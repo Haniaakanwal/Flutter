@@ -1,0 +1,291 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main {
+  width: 100%;
+}
+main header {
+  padding: 1.5rem;
+}
+main header .links {
+  display: none;
+}
+main .section1 {
+  width: 100%;
+  background: linear-gradient(rgb(223, 247, 255), rgb(255, 225, 230));
+  padding: 3rem;
+}
+main .section1 .top {
+  display: flex;
+  align-items: center;
+  flex-direction: column-reverse;
+  gap: 3rem;
+}
+main .section1 .top h1 {
+  text-align: center;
+  font-size: 3rem;
+  line-height: 2.7rem;
+}
+main .section1 .top img {
+  width: 100%;
+}
+main .section1 .bottom {
+  padding: 2.5rem 0.5rem;
+}
+main .section1 .bottom p {
+  font-size: 1.8rem;
+  text-align: center;
+  font-weight: 450;
+}
+main .section2 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 3rem;
+}
+main .section2 .box {
+  padding: 1.5rem 0;
+  border-top: 3px solid rgba(202, 202, 202, 0.699);
+}
+main .section2 .box h1 {
+  font-size: 2rem;
+}
+main .section2 .box p {
+  padding: 1rem 0;
+  opacity: 0.8;
+}
+main .section2 .box img {
+  width: 90%;
+}
+main .section3, main .section4, main .section5, main .section6 {
+  width: 100%;
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 2rem;
+}
+main .section3 .text h2, main .section4 .text h2, main .section5 .text h2, main .section6 .text h2 {
+  font-size: 1.4rem;
+  opacity: 0.8;
+}
+main .section3 .text h1, main .section4 .text h1, main .section5 .text h1, main .section6 .text h1 {
+  font-size: 2.5rem;
+  padding: 1.5rem 0;
+}
+main .section3 .text p, main .section4 .text p, main .section5 .text p, main .section6 .text p {
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+main .section3 .text button, main .section4 .text button, main .section5 .text button, main .section6 .text button {
+  margin-top: 2rem;
+  border: 1px solid #0468d7;
+  background-color: white;
+  padding: 0.8rem 2rem;
+  border-radius: 2rem;
+  color: #0468d7;
+  font-weight: 700;
+}
+main .section3 .text button:nth-of-type(2), main .section4 .text button:nth-of-type(2), main .section5 .text button:nth-of-type(2), main .section6 .text button:nth-of-type(2) {
+  border: none;
+  color: black;
+}
+main .section3 img, main .section4 img, main .section5 img, main .section6 img {
+  width: 100%;
+}
+main .section4, main .section6 {
+  background: linear-gradient(rgb(236, 251, 255), rgb(255, 255, 187));
+}
+main .section4 .text button, main .section6 .text button {
+  background-color: #0468d7;
+  color: white;
+}
+main .section7 {
+  width: 90%;
+  background-color: rgb(0, 23, 80);
+  padding: 4rem 3rem;
+  margin: 5%;
+  border-radius: 3rem;
+  color: white;
+  background-image: url(./imgs/get-started-background.72521e62275b24d3c37d.png);
+  background-size: cover;
+  background-position: center;
+}
+main .section7 h1 {
+  font-size: 3rem;
+  z-index: 2;
+}
+main .section7 p {
+  font-size: 1.2rem;
+  padding: 1.5rem 0;
+  z-index: 2;
+}
+main .section7 img {
+  display: block;
+  -o-object-fit: cover;
+     object-fit: cover;
+  position: absolute;
+  top: 0%;
+  right: 0;
+  width: 82%;
+  z-index: 1;
+}
+main .section7 button {
+  margin-top: 2rem;
+  background-color: white;
+  padding: 0.8rem 2rem;
+  border-radius: 2rem;
+  color: #0468d7;
+  font-weight: 700;
+}
+main .section7 button:nth-of-type(2) {
+  background-color: transparent;
+  border: none;
+  color: rgb(255, 255, 255);
+}
+main footer {
+  width: 100%;
+  background-color: rgb(240, 240, 240);
+  padding: 3rem;
+}
+main footer .top {
+  text-transform: capitalize;
+}
+main footer .top .links {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 2rem;
+}
+main footer .top .links h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+main footer .top .links a {
+  text-decoration: none;
+  color: rgb(59, 59, 59);
+  padding: 0.3rem 0;
+}
+main footer .bottom {
+  border-top: 1px solid grey;
+  padding: 1rem;
+  text-align: center;
+  opacity: 0.8;
+}
+main footer .bottom h3 {
+  opacity: 0.9;
+  padding: 2rem;
+}
+
+@media (min-width: 900px) {
+  main {
+    width: 100%;
+  }
+  main header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1.5rem 0;
+    position: fixed;
+    background-color: #ffffff;
+    width: 100%;
+    z-index: 99;
+  }
+  main header .links {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+  main header .links a {
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: rgb(53, 53, 53);
+    font-weight: 500;
+  }
+  main header .links button {
+    background-color: #0468d7;
+    padding: 0.8rem 2rem;
+    border-radius: 2rem;
+    color: #ffffff;
+    border: none;
+    font-weight: 700;
+  }
+  main .section1 {
+    width: 100%;
+    padding: 5rem 8%;
+  }
+  main .section1 .top {
+    flex-direction: row;
+  }
+  main .section1 .top img {
+    width: 50%;
+  }
+  main .section1 .top h1 {
+    font-size: 5rem;
+    width: 50%;
+    text-align: left;
+    line-height: 5rem;
+  }
+  main .section1 .bottom {
+    padding: 5%;
+  }
+  main .section1 .bottom p {
+    text-align: center;
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+  main .section2 {
+    width: 100%;
+    flex-direction: row;
+    gap: 3rem;
+  }
+  main .section2 p {
+    font-size: 1.3rem;
+  }
+  main .section3, main .section4, main .section5, main .section6 {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem;
+  }
+  main .section3 .text, main .section4 .text, main .section5 .text, main .section6 .text {
+    width: 45%;
+  }
+  main .section3 .text h1, main .section4 .text h1, main .section5 .text h1, main .section6 .text h1 {
+    font-size: 4.5rem;
+  }
+  main .section3 img, main .section4 img, main .section5 img, main .section6 img {
+    -o-object-fit: cover;
+       object-fit: cover;
+    width: 45%;
+  }
+  main .section4, main .section6 {
+    flex-direction: row-reverse;
+    gap: 4rem;
+  }
+  main .section7 {
+    padding: 4rem 8rem;
+  }
+  main .section7 p {
+    padding: 1rem 0;
+  }
+  main footer .top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-bottom: 3rem;
+  }
+  main footer .top .img {
+    width: 30%;
+  }
+  main footer .bottom {
+    padding-top: 3rem;
+  }
+}/*# sourceMappingURL=style.css.map */
